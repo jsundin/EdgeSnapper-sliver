@@ -1,0 +1,22 @@
+{
+  "name": "EdgeSnapper",
+  "version": "v0.0.1",
+  "command_name": "edgesnapper",
+  "extension_author": "jsundin",
+  "original_author": "Dragkob",
+  "repo_url": "https://github.com/jsundin/EdgeSnapper-sliver",
+  "help": "EdgeSnapper",
+  "entrypoint": "edgesnapper",
+  "files": [
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "edgesnapper.x64.dll"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "edgesnapper.x86.dll"
+    }
+  ]
+}
