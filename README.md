@@ -3,7 +3,7 @@ A Sliver extension of "PathBeta" from Dragkob's [EdgeSnapper](https://github.com
 Since the application is mixing cout/wcout/cerr and we need to capture the streams individually, the output ordering is a bit weird. But it works fine.
 
 ## Usage
-Note: If you run into a missing "processsnapshot.h" you may need a newer migw than your distro supplies (maybe?).
+Note: If you run into a missing "processsnapshot.h" you may need a newer mingw than your distro supplies (maybe?).
 
 This should work:
 ```
